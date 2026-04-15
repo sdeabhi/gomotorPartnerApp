@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "gomotor-partner",
+    "name": "GoMotor Partner",
     "slug": "gomotor-partner",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -9,9 +9,11 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "gomotor.partner"
     },
     "android": {
+      "package": "gomotor.partner",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -30,12 +32,12 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
+          "image": "./src/assets/logo.png",
+          "imageWidth": 250,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#0767B6",
           "dark": {
-            "backgroundColor": "#000000"
+            "backgroundColor": "#0767B6"
           }
         }
       ]
@@ -43,6 +45,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4e7bf4e2-0ea6-481f-914d-74ab585a9b17"
+      }
     }
   }
 }
